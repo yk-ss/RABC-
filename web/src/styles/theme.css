@@ -1,0 +1,187 @@
+:root {
+  --bg: #f3f6fb;
+  --panel: #ffffff;
+  --panel-soft: #f8fafc;
+  --text: #0f172a;
+  --muted: #64748b;
+  --line: #e2e8f0;
+  --primary: #2563eb;
+  --primary-hover: #1d4ed8;
+  --danger: #ef4444;
+  --success: #10b981;
+  --radius: 12px;
+  --shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+}
+
+* { box-sizing: border-box; }
+html, body, #app { margin: 0; min-height: 100%; font-family: Inter, "PingFang SC", "Microsoft YaHei", sans-serif; color: var(--text); }
+
+.page { padding: 20px; }
+h2 { margin: 0 0 12px; font-size: 24px; }
+h3 { margin: 0 0 10px; }
+
+input, select, button {
+  height: 40px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  font-size: 14px;
+  transition: all .2s ease;
+}
+
+input, select {
+  width: 100%;
+  padding: 0 12px;
+  background: #fff;
+}
+
+input:focus, select:focus {
+  outline: none;
+  border-color: #93c5fd;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+button {
+  padding: 0 14px;
+  border: none;
+  background: var(--primary);
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover { background: var(--primary-hover); }
+button:disabled { opacity: .6; cursor: not-allowed; }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: 0 1px 0 rgba(15, 23, 42, 0.02);
+}
+
+thead th {
+  background: #f8fafc;
+  color: #334155;
+  font-weight: 600;
+}
+
+th, td {
+  border: 1px solid var(--line);
+  padding: 10px 12px;
+  text-align: left;
+}
+
+.msg {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid transparent;
+}
+
+.msg-success {
+  background: #ecfdf5;
+  color: #047857;
+  border-color: #a7f3d0;
+}
+
+.msg-error {
+  background: #fef2f2;
+  color: #b91c1c;
+  border-color: #fecaca;
+}
+
+/* --- 个性化设置：主题模式 --- */
+html[data-theme-mode='dark'] {
+  --bg: #0f172a;
+  --panel: #111827;
+  --panel-soft: #1f2937;
+  --text: #e5e7eb;
+  --muted: #94a3b8;
+  --line: #334155;
+  --primary: #3b82f6;
+  --primary-hover: #2563eb;
+  --danger: #f87171;
+  --success: #34d399;
+  --shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+}
+
+html[data-theme-mode='dark'] body,
+html[data-theme-mode='dark'] #app {
+  background: var(--bg);
+  color: var(--text);
+}
+
+html[data-theme-mode='dark'] .page-header,
+html[data-theme-mode='dark'] .panel,
+html[data-theme-mode='dark'] .table-wrap,
+html[data-theme-mode='dark'] .modal-card,
+html[data-theme-mode='dark'] .confirm-card,
+html[data-theme-mode='dark'] .layout-modal,
+html[data-theme-mode='dark'] .topbar,
+html[data-theme-mode='dark'] .lock-card {
+  background: var(--panel) !important;
+  color: var(--text) !important;
+  border-color: var(--line) !important;
+}
+
+html[data-theme-mode='dark'] th {
+  background: var(--panel-soft) !important;
+  color: var(--text) !important;
+}
+
+html[data-theme-mode='dark'] td,
+html[data-theme-mode='dark'] th,
+html[data-theme-mode='dark'] input,
+html[data-theme-mode='dark'] select {
+  border-color: var(--line) !important;
+}
+
+html[data-theme-mode='dark'] input,
+html[data-theme-mode='dark'] select {
+  background: #0b1220 !important;
+  color: var(--text) !important;
+}
+
+html[data-theme-mode='dark'] .msg-success {
+  background: rgba(16, 185, 129, 0.18);
+  color: #6ee7b7;
+  border-color: rgba(16, 185, 129, 0.4);
+}
+
+html[data-theme-mode='dark'] .msg-error {
+  background: rgba(239, 68, 68, 0.2);
+  color: #fca5a5;
+  border-color: rgba(239, 68, 68, 0.45);
+}
+
+/* --- 个性化设置：布局密度 --- */
+html[data-layout-density='compact'] .page {
+  padding: 12px;
+}
+
+html[data-layout-density='compact'] .page-header {
+  padding: 10px 12px !important;
+}
+
+html[data-layout-density='compact'] .toolbar,
+html[data-layout-density='compact'] .batch-bar {
+  gap: 8px !important;
+}
+
+html[data-layout-density='compact'] .btn,
+html[data-layout-density='compact'] input,
+html[data-layout-density='compact'] select,
+html[data-layout-density='compact'] button {
+  height: 32px !important;
+  font-size: 12px !important;
+}
+
+html[data-layout-density='compact'] th,
+html[data-layout-density='compact'] td {
+  padding: 7px 8px !important;
+  font-size: 12px !important;
+}
+
+html[data-layout-density='compact'] .modal-form {
+  gap: 8px !important;
+}
